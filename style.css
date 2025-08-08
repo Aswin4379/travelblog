@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #333;
+  background-color: rgb(27, 211, 211);
+}
+
+header {
+    background: url(images/home1.jpg) no-repeat center center/cover;
+  height: 90vh;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+
+}
+#body{
+    background-image: url('images/home1.jpg');
+    }
+
+header h1 {
+  font-size: 3.5em;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+nav {
+  background: #333;
+  display: flex;
+  justify-content: center;
+  padding: 10px 0;
+}
+
+nav a {
+  color: white;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color:goldenrod;
+}
+
+section {
+  padding: 50px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2em;
+  color: #444;
+}
+
+.about p {
+  font-size: 1.1em;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.places {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.place-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.place-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.place-card h3 {
+  padding: 10px;
+  text-align: center;
+}
+
+.contact form {
+  max-width: 600px;
+  margin: auto;
+}
+
+.contact input, .contact textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact button {
+  background: #333;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: #aaa;
+}
+.a{
+    align-items: center;
+    line-height: 50px;
+    font-size: 22px;
+    font-style: italic;font-weight: bold;
+
+}
+.b{
+    font-weight: bold;
+    padding:27px;
+    line-break: anywhere;
+}
+.c{
+    font-weight: bold;
+    padding:27px;
+    line-break: anywhere;
+}
+.d{
+    font-weight: bold;
+    padding:27px;
+    line-break: anywhere;
+}
+.e{
+    font-weight: bold;
+    padding:27px;
+    line-break: anywhere;
+}
+.f{
+    font-weight: bold;
+    padding:27px;
+    line-break: anywhere;
+}
+.g{
+    font-weight: bold;
+    padding:27px;
+    line-break: anywhere;
+}
+h1{
+    text-align: center;
+    color:goldenrod;
+    font-size: 55px;
+    
+}
